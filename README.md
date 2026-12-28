@@ -1,7 +1,7 @@
 
 <div align="center">
   <h1>¡Hola! Soy Roman 👋</h1>
-  <h3>Estudiante de Análisis de Sistemas y Desarrollo de Software | Full Stack Developer en formación 🚀</h3>
+  <h3>Estudiante de la Tec. Sup en Análisis de Sistemas y Desarrollo de Software | Full Stack Developer en formación 🚀</h3>
   <p>
     💻 Apasionado por el desarrollo backend, la arquitectura de software y las interfaces limpias
   </p>
