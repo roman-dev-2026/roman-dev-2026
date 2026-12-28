@@ -1,4 +1,4 @@
-<!-- ENCABEZADO / BANNER -->
+
 <div align="center">
   <h1>¡Hola! Soy Roman 👋</h1>
   <h3>Estudiante de Análisis de Sistemas y Desarrollo de Software | Full Stack Developer en formación 🚀</h3>
