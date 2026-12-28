@@ -1,9 +1,8 @@
 <!-- ENCABEZADO / BANNER -->
 <div align="center">
-  <h1>¡Hola! Soy Román Omar Maldonado 👋</h1>
+  <h1>¡Hola! Soy Roman 👋</h1>
   <h3>Estudiante de Análisis de Sistemas y Desarrollo de Software | Full Stack Developer en formación 🚀</h3>
   <p>
-    📍 Salta, Argentina &nbsp;|&nbsp;
     💻 Apasionado por el desarrollo backend, la arquitectura de software y las interfaces limpias
   </p>
 </div>
@@ -14,20 +13,19 @@
 <h2>👨‍💻 Sobre mí</h2>
 
 <p>
-  Actualmente estoy cursando la <b>Tecnicatura Superior en Análisis de Sistemas y Desarrollo de Software</b> en el Instituto de Carreras Superiores N° 6030 (egresando en 2027). 
+  Actualmente estoy finalizando la <b>Tecnicatura Superior en Análisis de Sistemas y Desarrollo de Software</b> en el Instituto de Carreras Superiores N° 6030 (egresando en 2027). 
 </p>
 
 <ul>
-  <li>🔭 Actualmente desarrollando <b>Practica2027.Hospital</b>, un sistema integral de gestión hospitalaria con Spring Boot, Thymeleaf y MySQL.</li>
-  <li>🌱 Profundizando en <b>Spring Security, JWT, Docker, CI/CD (Jenkins & SonarQube)</b>, además de expandir mi stack con <b>Django y C#</b>.</li>
-  <li>💡 Me enfoco en escribir código limpio, aplicar patrones de diseño, modelado UML y cuidar la experiencia visual de cada proyecto.</li>
-  <li>🧠 Practico lógica y estructuras de datos con <b>Java en LeetCode</b>.</li>
-  <li>🤝 Disfruto trabajar en equipo, ayudar a otros a depurar código y documentar proyectos de forma clara.</li>
+  <li>🔭 Eh trabajado con mis compañeros para desarrollar un proyecto para un <b>Hospital</b>, desarrollamos juntos un sistema integral de gestión hospitalaria con Spring Boot, Thymeleaf y MySQL.</li>
+  <li>🌱 Actualemente estoy profundizando en <b>Spring Security, JWT, Docker, CI/CD (Jenkins o github actions & SonarQube)</b>, además de expandir mi stack con <b>Python + Django y C# + ASP.NET CORE</b>.</li>
+  <li>💡 Me enfoco en escribir código limpio, cuentos con conocimientos practicos sobre patrones de diseño, modelado UML.</li>
+  <li>🧠 Practico lógica y estructuras de datos con <b>Java</b>.</li>
+  <li>🤝 Disfruto trabajar en equipo, ayudar a otros a corregir código y documentar proyectos de forma clara.</li>
 </ul>
 
 <hr/>
 
-<!-- TECH STACK -->
 <h2>🛠️ Tecnologías y Herramientas</h2>
 
 <div align="center">
