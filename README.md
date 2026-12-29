@@ -1,4 +1,3 @@
-
 <div align="center">
   <h1>¡Hola! Soy Roman 👋</h1>
   <h3>Estudiante de la Tec. Sup en Análisis de Sistemas y Desarrollo de Software | Full Stack Developer en formación 🚀</h3>
